@@ -1,0 +1,170 @@
+[14-Mar-2020 21:54:14 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function cDbUtils::getServiceRows(), 0 passed in /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php on line 2 and exactly 1 expected in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php:815
+Stack trace:
+#0 /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php(2): cDbUtils->getServiceRows()
+#1 {main}
+  thrown in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php on line 815
+[14-Mar-2020 21:55:34 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function cDbUtils::getServiceRows(), 0 passed in /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php on line 2 and exactly 1 expected in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php:815
+Stack trace:
+#0 /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php(2): cDbUtils->getServiceRows()
+#1 {main}
+  thrown in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php on line 815
+[14-Mar-2020 22:22:27 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function cDbUtils::getServiceRows(), 0 passed in /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php on line 2 and exactly 1 expected in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php:823
+Stack trace:
+#0 /home/iwayinfotech/public_html/pestdialindia.in/admin/viewservices.php(2): cDbUtils->getServiceRows()
+#1 {main}
+  thrown in /home/iwayinfotech/public_html/pestdialindia.in/admin/lib/func.php on line 823
+[26-Dec-2024 22:43:00 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:43:03 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:43:48 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:43:50 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:43:51 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:45:59 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:46:01 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:46:41 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:47:09 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:47:10 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:47:30 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:47:47 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:47:49 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:51:26 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[26-Dec-2024 22:51:31 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method cDbUtils::getSliders() in /home/panelspace/srilaxmisales.com/admin/view-slider.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/view-slider.php on line 2
+[27-Dec-2024 21:45:29 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/view-services.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:45:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/view-services.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:08 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/view-services.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:09 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/view-services.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:11 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/view-services.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:23 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/add-service.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:25 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:27 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:60
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 60
+[27-Dec-2024 21:46:37 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:46:41 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:46:47 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:47:06 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:47:29 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:47:31 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:62
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 62
+[27-Dec-2024 21:47:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:65
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 65
+[27-Dec-2024 21:47:45 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:65
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 65
+[27-Dec-2024 21:47:50 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:65
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 65
+[27-Dec-2024 21:47:55 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:65
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 65
+[27-Dec-2024 21:48:29 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function isActive() in /home/panelspace/srilaxmisales.com/admin/header.php:65
+Stack trace:
+#0 /home/panelspace/srilaxmisales.com/admin/home.php(1): include()
+#1 {main}
+  thrown in /home/panelspace/srilaxmisales.com/admin/header.php on line 65
